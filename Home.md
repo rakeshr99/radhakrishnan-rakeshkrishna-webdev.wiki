@@ -2,7 +2,9 @@
 
 a)Cisco Service Contract Center (CSCC) is a web application allows its Customers to manage their Cisco services ordering,
 quoting and contract management activities in one location.
+
 b)New Business Online is a retail order management system of Standard Bank of South Africa
+
 c)Oracle's FLEXCUBE Private Banking Suite, provides wealth managers with the ability to understand 
 what customer’s need, increase the reach and distribution of the services offered and deliver superior customer service.
 
