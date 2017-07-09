@@ -18,6 +18,13 @@ b)Project -
 
 c)Assignment - 
 
+git clone https://github.com/jannunzi/web-dev-template.git
+cd web-dev-template
+npm install
+mongod
+node server.js
+browse to localhost:3000
+
 
 
 
