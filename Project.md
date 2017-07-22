@@ -29,8 +29,56 @@ Yelp Fusion
 
 # 3 potential domain objects
 
-1)Restaurant 
-2)Reviews 
-3)Contact Information 
+* Restaurant 
+* Reviews 
+* Contact Information 
+
+# potential human users for your domain
+
+* Registered User
+* Restaurant Owner
+* Anonymous User
+* Application Admin
+
+# Goals of users
+
+## Registered User
+* User can write reviews about a restaurant and provide ratings.
+* User can see the details of the restaurant. 
+* User updates his/her reviews.
+
+## Anonymous user
+* User can search for restaurants nearby
+* User can get all the contact details required 
+* User can read only limited number of reviews
+
+## Owner
+
+* Owner can add a new restaurant to the website.
+* Owner can update existing details of the restaurant in case if any new services are added or contact details of the restaurant. add photos and links, business hours and phone number, address.
+* Owner can delete the restaurant if they are planning to close down or take their restaurant off the internet.
+
+## relation with domain objects
+* registered user -> Restaurant - many to many
+* registered user -> Reviews- many to many
+* Restaurant owner -> Restaurant - many to many
+* Restaurant owner -> Reviews- many to many
+* Anonymous user -> Restaurant - many to many
+* Anonymous user -> Reviews- many to many
+
+## relations with other users
+* registered user can be related to many Restaurant owners
+* Restaurant owner can be related to many registered users
+* Anonymous user can read reviews of many registered users
+* Anonymous user can see all the restaurants added by restaurant owners
+* The  Restaurant owner can reply to many reviews written by customers.
+* registered or anonymous users can read all the details updated by restaurant owner,
+
+## relations with other domain objects
+* Restaurant -> Reviews - many to many
+* Restaurant -> contact information - one to one
+
+
+
 
 
