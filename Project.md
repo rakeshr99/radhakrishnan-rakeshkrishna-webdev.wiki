@@ -29,8 +29,8 @@ Yelp Fusion
 
 # 3 potential domain objects
 
-1)Restaurant
-2)Reviews
-3)Contact Information
+1)Restaurant 
+2)Reviews 
+3)Contact Information 
 
 
