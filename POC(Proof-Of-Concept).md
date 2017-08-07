@@ -4,6 +4,7 @@ Created an app with Yelp fusion API and received the credentials and access toke
 
 ## API request and response using Postman
 request to receive access token from yelp providing the key and secret
+
 POST : https://api.yelp.com/oauth2/token
 
 GET : https://api.yelp.com/v3/businesses/search?term=uhop&location=boston
