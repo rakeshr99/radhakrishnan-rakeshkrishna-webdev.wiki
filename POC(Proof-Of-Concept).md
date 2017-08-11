@@ -64,8 +64,11 @@ response:
 }
 
 # Test Proof of Concept
-1)log in to : https://radhakrishnan-rakesh-project.herokuapp.com/ 
+1)log in to : https://radhakrishnan-rakesh-project.herokuapp.com/
+
 2)click on Proof of Concept(POC) link 
+
 3)Navigates user to search page 
+
 4)clicking on search will give you list of all restaurants and then clicking on a particular restaurant it navigates
 user to the details page which displays the details of the restaurant as json object 
