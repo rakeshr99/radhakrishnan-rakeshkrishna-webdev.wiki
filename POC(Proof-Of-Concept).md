@@ -63,8 +63,9 @@ response:
 ]
 }
 
-Was able to receive responses from the API using Postman but when trying to implement the code in local, it was breaking with the below error 
-
-XMLHttpRequest cannot load https://api.yelp.com/oauth2/token. Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. Origin 'http://localhost:3000' is therefore not allowed access. The response had HTTP status code 404.
-
-Error is because of CORS and will be implemented once professor goes through this in the class
+# Test Proof of Concept
+1)log in to : https://radhakrishnan-rakesh-project.herokuapp.com/
+2)click on Proof of Concept(POC) link
+3)Navigates user to search page
+4)clicking on search will give you list of all restaurants and then clicking on a particular restaurant it navigates
+user to the details page which displays the details of the restaurant as json object
