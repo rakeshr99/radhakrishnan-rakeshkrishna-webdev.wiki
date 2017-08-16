@@ -33,7 +33,7 @@ Yelp Fusion
 * Reviews 
 * Contact Information 
 
-# potential human users for your domain
+# potential human users for domain
 
 * Registered User
 * Restaurant Owner
