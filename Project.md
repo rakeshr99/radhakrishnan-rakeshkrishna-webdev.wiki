@@ -31,7 +31,7 @@ Yelp Fusion
 
 * Restaurant 
 * Reviews 
-* Contact Information 
+* Contact Information/Location 
 
 # potential human users for domain
 
